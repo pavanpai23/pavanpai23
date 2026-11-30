@@ -13,7 +13,7 @@ Hey, I'm Pavan Pai 👋<br>AI/ML Enthusiast | Full-Stack Developer<br><br>🔭 C
 ![](https://github-readme-stats.shion.dev/api/top-langs/?username=pavanpai23&theme=dark&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
 
 ## 📈 Contribution Activity
-[![Pavan's Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pavanpai23&theme=github-compact&hide_border=true&area=true)](https://github.com/pavanpai23)
+![GitHub Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=pavanpai23&theme=github-compact)
 
 ## 🏆 GitHub Trophies
 ![](https://github-profile-trophy.vercel.app/?username=pavanpai23&theme=radical&no-frame=false&no-bg=true&margin-w=4)

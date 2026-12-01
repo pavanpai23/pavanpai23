@@ -1,5 +1,5 @@
-# 💫 About Me:
-Hey, I'm Pavan Pai 👋<br>AI/ML Enthusiast | Full-Stack Developer<br><br>🔭 Currently building AI-powered applications like TraceMind AI & IntelliQuery AI.<br>👯 Open to collaborating on AI/ML, Generative AI & Full-Stack projects.<br>🤝 Exploring LLMs, AI Engineering and scalable backend architectures.<br>🌱 Learning Deep Learning, Generative AI, FastAPI & System Design.<br>💬 Ask me about Python, Java, Machine Learning, MERN Stack & DSA.<br>⚡ I love turning innovative ideas into practical solutions!
+# Hey, I'm Pavan Pai 👋<br>AI/ML Enthusiast | Full-Stack Developer<br>
+<br>🔭 Currently building AI-powered applications like TraceMind AI & IntelliQuery AI.<br>👯 Open to collaborating on AI/ML, Generative AI & Full-Stack projects.<br>🤝 Exploring LLMs, AI Engineering and scalable backend architectures.<br>🌱 Learning Deep Learning, Generative AI, FastAPI & System Design.<br>💬 Ask me about Python, Java, Machine Learning, MERN Stack & DSA.<br>⚡ I love turning innovative ideas into practical solutions!
 
 
 ## 🌐 Socials:

@@ -3,9 +3,9 @@
 
 <table>
 <tr>
-<td width="140" align="center" valign="middle">
+<td width="230" align="center" valign="middle">
 
-<img src="https://e7.pngegg.com/pngimages/294/667/png-clipart-super-mario-carrying-green-gift-box-illustration-super-mario-bros-super-mario-3d-land-luigi-mario-bros-super-mario-bros-nintendo.png" height="110" alt="Super Mario holding a gift">
+<img src="https://e7.pngegg.com/pngimages/294/667/png-clipart-super-mario-carrying-green-gift-box-illustration-super-mario-3d-land-luigi-mario-bros-super-mario-bros-nintendo.png" width="190" alt="Mario holding a gift">
 
 </td>
 <td valign="middle">
@@ -14,7 +14,7 @@
 - 🧠 I'm learning Machine Learning and Generative AI.
 - 👯 I'm looking to collaborate on real-world projects.
 - 🤝 I enjoy coding and problem-solving.
-- 🚀 I'm exploring LLMs and AI Engineering.
+- 🚀 Exploring LLMs, FastAPI and AI Engineering.
 
 </td>
 </tr>

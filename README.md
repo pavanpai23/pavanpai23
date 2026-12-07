@@ -1,21 +1,21 @@
 
-# 👋 Hi, I'm Pavan Pai! 😊
-
-### AI/ML Enthusiast | Full-Stack Developer
+<h1>👋 Hi, I'm Pavan Pai! 😊</h1>
 
 <table>
 <tr>
-<td width="25%" align="center" valign="middle">
-<img src="https://www.mariowiki.com/images/6/63/Mario_Running.gif?4539e=" width="120" alt="Super Mario Running">
+<td width="200" align="center" valign="middle">
+
+<img src="https://e7.pngegg.com/pngimages/294/667/png-clipart-super-mario-carrying-green-gift-box-illustration-super-mario-bros-super-mario-3d-land-luigi-mario-bros-super-mario-bros-nintendo.png" width="140" alt="Mario holding a gift">
+
 </td>
-<td width="75%" valign="middle">
-<ul>
-<li>🔭 I'm currently working on AI-powered applications like TraceMind AI & IntelliQuery AI!</li>
-<li>🧠 I'm learning Machine Learning and Generative AI.</li>
-<li>👯 I'm looking to collaborate on real-world projects.</li>
-<li>🤝 I enjoy coding and problem-solving.</li>
-<li>🚀 Exploring LLMs, FastAPI and AI Engineering.</li>
-</ul>
+<td valign="middle">
+
+- 🔭 I'm currently working on AI-powered applications like TraceMind AI & IntelliQuery AI!
+- 🧠 I'm learning Machine Learning and Generative AI.
+- 👯 I'm looking to collaborate on real-world projects.
+- 🤝 I enjoy coding and problem-solving.
+- 🚀 Exploring LLMs, FastAPI and AI Engineering.
+
 </td>
 </tr>
 </table>

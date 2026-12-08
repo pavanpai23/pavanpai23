@@ -1,8 +1,6 @@
 
 # 👋 Hi, I'm Pavan Pai! 😊
 
-### AI/ML Enthusiast | Full-Stack Developer
-
 <table>
 <tr>
 <td width="25%" align="center" valign="middle">
